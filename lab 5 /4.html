@@ -1,0 +1,72 @@
+<!-- Зургуудаа харуулах HTML (жишээ) -->
+<section id="gallery" aria-label="Зургийн цомог">
+  <!-- Нэгтгэсэн бүх зургуудын текстийг дээд талд харуулах -->
+  <div id="all-text">
+    <!-- Та энд дээрх текстүүдийг тохируулна -->
+    Зураг 1: IMAGE1_TEXT | Зураг 2: IMAGE2_TEXT | Зураг 3: IMAGE3_TEXT
+  </div>
+
+  <!-- Зургийн сэтгэгдэлтэй үзүүлэл -->
+  <div class="images">
+    <figure>
+      <img src="path/to/image1.jpg" alt="IMAGE1_TEXT" />
+      <figcaption>IMAGE1_TEXT</figcaption>
+    </figure>
+
+    <figure>
+      <img src="path/to/image2.jpg" alt="IMAGE2_TEXT" />
+      <figcaption>IMAGE2_TEXT</figcaption>
+    </figure>
+
+    <!-- Сүүлийн зураг — дарахад линктэй -->
+    <figure>
+      <a
+        href="https://example.com/target-page-or-image3.jpg"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img src="path/to/image3.jpg" alt="IMAGE3_TEXT" />
+      </a>
+      <figcaption lang="mn">IMAGE3_TEXT</figcaption>
+    </figure>
+  </div>
+
+  <!-- Хөнгөн CSS (жишээ) -->
+  <style>
+    #gallery {
+      max-width: 900px;
+      margin: 0 auto;
+      font-family: sans-serif;
+    }
+    #all-text {
+      padding: 12px;
+      background: #f7f7f7;
+      border-radius: 6px;
+      margin-bottom: 16px;
+    }
+    .images {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    figure {
+      margin: 0;
+      width: 30%;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    figcaption {
+      font-size: 0.9rem;
+      margin-top: 6px;
+    }
+    @media (max-width: 600px) {
+      figure {
+        width: 100%;
+      }
+    }
+  </style>
+</section>
